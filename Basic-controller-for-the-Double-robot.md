@@ -1,4 +1,4 @@
-# Basic controller for the Double robot
+# Basic Info
 
 Send low-level commands to the Double robot, access the iPad/iPhone camera and and utter sentences.
 
